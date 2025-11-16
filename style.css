@@ -1,0 +1,235 @@
+
+:root {
+    --color-primary: #4CA1E6;
+    --color-secondary:#6BB2DB;
+    --color-neutral: #f8f9fa;
+
+    /*derived colours*/
+    --color-primary-light: #94C6F0;
+    --color-primary-dark: #1C79C4;
+    --color-text: #2d3748;
+    --color-text-light: #718096;
+    --color-white: #ffffff;
+    --color-border: #e2e8f0;
+
+    /*fonts*/
+    --font-heading: 'Playfair Display', serif;
+    --font-body: 'Open Sans', sans-serif;
+
+    /*spacing*/
+    --spacing-xs: 0.5rem;
+    --spacing-sm: 1rem;
+    --spacing-md: 2rem;
+    --spacing-lg: 4rem;
+    --spacing-xl: 6rem;
+
+    /*border radius*/
+    --border-radius: 8px;
+
+}
+
+/*reset and base styling*/
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: var(--font-body);
+    line-height: 1.6;
+    color: var(--color-text);
+    background-color: var(--color-neutral);
+}
+
+
+h1, h2, h3, h4, h5, h6 {
+    font-family: var(--font-heading);
+    color: var(--color-primary-dark);
+    margin-bottom: var(--spacing-sm);
+    font-weight: 600;
+}
+
+h1{
+    font-size: 2.5rem;
+    text-align: center;
+    padding: var(--spacing-md);
+    background-color: var(--color-primary);
+    color: var(--color-white);
+    margin-bottom: 0;
+}
+
+h2{
+    font-size: 2rem;
+    margin-top: var(--spacing-md);
+    padding-bottom: var(--spacing-xs);
+    border-bottom: 2px solid var(--color-secondary);
+}
+
+p{
+    margin-bottom: var(--spacing-sm);
+    font-size: 1.1rem;
+}
+
+a{
+    color: var(--color-primary);
+    transition: color 0.3s ease;
+}
+
+a:hover{
+    color: var(--color-secondary);
+}
+
+
+nav {
+    background-color: var(--color-primary);
+    padding: var(--spacing-sm) 0;
+}
+
+nav ul {
+    display: flex;
+    justify-content: center;
+    list-style: none;
+    flex-wrap: wrap;
+}
+
+nav a {
+    color: var(--color-white);
+    text-decoration: none;
+    font-weight: 500;
+    padding: var(--spacing-xs);
+    border-radius: 4px;
+    transition: background-colour 0.5s ;
+}
+
+nav a:hover {
+    background-color: var(--color-primary-light);
+    color: var(--color-white);
+}
+
+
+/* Main Content */
+main{
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: var(--spacing-md);
+}
+
+section {
+    margin-bottom: var(--spacing-xl);
+    padding: var(--spacing-md);
+    background-color: var(--color-white);
+    border-radius: var(--border-radius);
+    box-shadow: 0 4px 6px rgba(0,0,0,0.5);
+}
+
+img{
+    max-width: 100%;
+    height: auto;
+    border-radius: var(--border-radius);
+    margin: var(--spacing-sm) 0;
+    box-shadow: 0 2px 4px rgba(0, 0, 0 ,0.1);
+    border: 1px solid var(--color-border);
+}
+
+section a {
+    display: block;
+    margin-top: var(--spacing-xs);
+    font-style: italic;
+    color: var(--color-text-light);
+    font-size: 0.9rem;
+}
+
+/* Form Styles */
+.contact-form {
+    margin-top: var(--spacing-md);
+}
+
+.form-group {
+    margin-bottom: var(--spacing-sm);
+}
+
+label {
+    display: block;
+    margin-bottom: var(--spacing-xs);
+    font-weight: 500;
+    color: var(--color-primary-dark);
+}
+
+input, textarea {
+    width: 100%;
+    padding: var(--spacing-xs);
+    border: 1px solid var(--color-border);
+    border-radius: 4px;
+    font-family: var(--font-body);
+    font-size: 1rem;
+}
+
+textarea {
+    min-height: 150px;
+    resize: vertical;
+}
+
+button {
+    background-color: var(--color-secondary);
+    color: var(--color-white);
+    border: none;
+    padding: var(--spacing-xs) var(--spacing-md);
+    font-size: 1.1rem;
+    font-weight: 600;
+    border-radius: 4px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+button:hover {
+    background-color: #e36950;
+}
+
+/* Footer */
+footer {
+    background-color: var(--color-primary);
+    color: var(--color-white);
+    text-align: center;
+    padding: var(--spacing-md);
+    margin-top: var(--spacing-xl);
+}
+
+footer a {
+    color: var(--color-white);
+    text-decoration: none;
+}
+
+footer a:hover {
+    color: var(--color-secondary);
+    text-decoration: underline;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    h1 {
+        font-size: 2rem;
+        padding: var(--spacing-sm);
+    }
+
+    h2 {
+        font-size: 1.5rem;
+    }
+
+    nav ul {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    nav li {
+        margin: var(--spacing-xs);
+    }
+
+    main {
+        padding: var(--spacing-sm);
+    }
+
+    section {
+        padding: var(--spacing-sm);
+    }
+}
